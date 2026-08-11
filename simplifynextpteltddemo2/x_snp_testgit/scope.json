@@ -1,0 +1,36 @@
+{
+  "scopeMeta": {
+    "name": "x_snp_testgit",
+    "sysId": "aa04460f97aa871058a53566f053af6f"
+  },
+  "scopeTree": {
+    "i2_server_development": {
+      "type": "tables",
+      "tables": {
+        "sys_script": {
+          "type": "records",
+          "records": {
+            "159442cf97aa871058a53566f053afa4": {
+              "name": "TestGit",
+              "updated": "2026-08-11 13:12:45",
+              "codeFields": {
+                "message": {
+                  "label": "Message",
+                  "type": "translated_html"
+                },
+                "script": {
+                  "label": "Script",
+                  "type": "script"
+                },
+                "condition": {
+                  "label": "Condition",
+                  "type": "condition_string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
